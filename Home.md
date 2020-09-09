@@ -1,9 +1,11 @@
 Welcome to the ATOP wiki!
 
-#Trading Code Set
+# Trading Code Set
 
 
 [TA-lib](https://ta-lib.org/)
+
+## Python
 
 https://github.com/mrjbq7/ta-lib
 
@@ -12,4 +14,4 @@ https://github.com/mrjbq7/ta-lib
 
 
 
-(https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
+[markdown](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
